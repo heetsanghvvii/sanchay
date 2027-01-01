@@ -52,7 +52,7 @@ A client who matches several rules ranks higher. Ties go to the larger portfolio
 
 ## 6. Business model (assumptions)
 
-**₹999 a month** for up to 150 clients, paid by the distributor. Investors pay nothing.
+**Solo: ₹999 a month** for up to 150 clients. **Team: ₹1,999** for up to 500 clients, with staff logins (not built). The distributor pays. Investors pay nothing.
 
 | The demo distributor | |
 |---|---|
@@ -61,6 +61,7 @@ A client who matches several rules ranks higher. Ties go to the larger portfolio
 | Sanchay's price as a share of that | about 3% |
 | Money that must be kept to cover the fee | about ₹12.4 lakh (₹11,988 a year ÷ 0.97%) |
 | In clients | about 4 average clients who would otherwise have left |
+| Left from each ₹999 after ₹150 hosting and support and a 2% payment fee | about ₹829, before a licensed fund data feed |
 
 Four saved clients a year is a real ask for a 128-client business. So the pitch can't rest on retention alone: time saved on proposals and reports has to carry part of it. If the pilot saves fewer than two clients, I would test a lower price or charge for proposals instead.
 

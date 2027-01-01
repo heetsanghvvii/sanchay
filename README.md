@@ -1,6 +1,6 @@
 # Sanchay
 
-> A workspace for Indian mutual fund distributors that opens with one answer: **who should I call today?** **[Try the demo](https://heetsanghvvii.github.io/sanchay/)** · **[Read the PRD](docs/PRD.md)**
+> A workspace for Indian mutual fund distributors that opens with one answer: **who should I call today?** **[Try the demo](https://heetsanghvvii.github.io/sanchay/)** · **[Read the PRD](docs/PRD.md)** · **[Business plan](docs/Business_Plan.pdf)**
 
 ![Dashboard with the daily call list, SIP book and AUM](docs/images/dashboard.png)
 
